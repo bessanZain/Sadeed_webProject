@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الرحلات السياحية | سديد</title>
+  <meta name="description" content="رحلات سياحية منظمة داخل ليبيا مع سديد">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="css/listings.css">
+</head>
+<body>
+
+  <!-- الهيدر: استبدله بالهيدر الموحّد للفريق عند الدمج -->
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="index.html">سديد</a>
+      <input type="checkbox" id="menu" class="menu-toggle">
+      <label for="menu" class="menu-btn">القائمة</label>
+      <nav aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="scholarships.html">المنح الدراسية</a>
+        <a href="tours.html" class="active">الرحلات السياحية</a>
+        <a href="login.html">تسجيل الدخول</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <div class="container">
+        <h1>رحلات داخل ليبيا</h1>
+        <p>من بحيرات الصحراء إلى آثار الساحل. اختر رحلتك واطّلع على برنامجها يومًا بيوم.</p>
+      </div>
+    </section>
+
+    <section class="container list-section">
+
+      <div class="filterable">
+        <fieldset class="filter">
+          <legend>نوع الرحلة</legend>
+          <label><input type="radio" name="filter" value="all" checked><span>الكل</span></label>
+          <label><input type="radio" name="filter" value="a"><span>صحراء</span></label>
+          <label><input type="radio" name="filter" value="b"><span>مدن وآثار</span></label>
+          <label><input type="radio" name="filter" value="c"><span>طبيعة وجبال</span></label>
+        </fieldset>
+      <div class="cards">
+        <!-- رحلة: أسبوع في صحراء فزان -->
+        <article class="card" data-type="a">
+          <img src="images/tour-fezzan.jpg" alt="فزان، جنوب ليبيا">
+          <div class="card-body">
+            <p class="card-top"><span>فزان، جنوب ليبيا</span></p>
+            <h2><a href="tour-fezzan.html">أسبوع في صحراء فزان</a></h2>
+            <p>بحيرات بين الكثبان، ومدينة جرمة القديمة، ورسوم صخرية عمرها آلاف السنين في جبال أكاكوس.</p>
+            <dl class="facts">
+              <div><dt>المدة</dt><dd>7 أيام</dd></div>
+              <div><dt>الانطلاق من</dt><dd>سبها</dd></div>
+              <div><dt>أفضل وقت</dt><dd>من أكتوبر إلى مارس</dd></div>
+            </dl>
+            <span class="more" aria-hidden="true">عرض البرنامج</span>
+          </div>
+        </article>
+
+        <!-- رحلة: ثلاثة أيام في غدامس -->
+        <article class="card" data-type="b">
+          <img src="images/tour-ghadames.jpg" alt="غدامس، غرب ليبيا">
+          <div class="card-body">
+            <p class="card-top"><span>غدامس، غرب ليبيا</span></p>
+            <h2><a href="tour-ghadames.html">ثلاثة أيام في غدامس</a></h2>
+            <p>أزقة مسقوفة وبيوت بيضاء في مدينة قديمة مدرجة على قائمة التراث العالمي، وغروب على كثبان الصحراء.</p>
+            <dl class="facts">
+              <div><dt>المدة</dt><dd>3 أيام</dd></div>
+              <div><dt>الانطلاق من</dt><dd>طرابلس</dd></div>
+              <div><dt>أفضل وقت</dt><dd>من أكتوبر إلى أبريل</dd></div>
+            </dl>
+            <span class="more" aria-hidden="true">عرض البرنامج</span>
+          </div>
+        </article>
+
+        <!-- رحلة: يوم في لبدة الكبرى -->
+        <article class="card" data-type="b">
+          <img src="images/tour-leptis.jpg" alt="الخمس، شمال غرب ليبيا">
+          <div class="card-body">
+            <p class="card-top"><span>الخمس، شمال غرب ليبيا</span></p>
+            <h2><a href="tour-leptis.html">يوم في لبدة الكبرى</a></h2>
+            <p>المسرح الروماني وقوس سبتيموس سيفيروس على شاطئ المتوسط، في رحلة تبدأ صباحًا وتنتهي قبل المغرب.</p>
+            <dl class="facts">
+              <div><dt>المدة</dt><dd>يوم واحد</dd></div>
+              <div><dt>الانطلاق من</dt><dd>طرابلس</dd></div>
+              <div><dt>أفضل وقت</dt><dd>طوال السنة، والربيع أفضل</dd></div>
+            </dl>
+            <span class="more" aria-hidden="true">عرض البرنامج</span>
+          </div>
+        </article>
+
+        <!-- رحلة: أربعة أيام في الجبل الأخضر -->
+        <article class="card" data-type="c">
+          <img src="images/tour-green.jpg" alt="الجبل الأخضر، شرق ليبيا">
+          <div class="card-body">
+            <p class="card-top"><span>الجبل الأخضر، شرق ليبيا</span></p>
+            <h2><a href="tour-green.html">أربعة أيام في الجبل الأخضر</a></h2>
+            <p>غابات العرعر ووادي الكوف وآثار شحات، ثم البحر في سوسة ورأس الهلال.</p>
+            <dl class="facts">
+              <div><dt>المدة</dt><dd>4 أيام</dd></div>
+              <div><dt>الانطلاق من</dt><dd>بنغازي</dd></div>
+              <div><dt>أفضل وقت</dt><dd>من مارس إلى مايو</dd></div>
+            </dl>
+            <span class="more" aria-hidden="true">عرض البرنامج</span>
+          </div>
+        </article>
+
+      </div>
+      </div>
+    </section>
+
+    <section class="container help">
+      <div>
+        <h2>تريد رحلة خاصة لعائلتك أو مجموعتك؟</h2>
+        <p>أرسل لنا الوجهة وعدد الأشخاص والتاريخ، ونقترح عليك برنامجًا مناسبًا.</p>
+      </div>
+      <a class="btn" href="https://wa.me/218935774505?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%AD%D9%84%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%AF%D8%A7%D8%AE%D9%84%20%D9%84%D9%8A%D8%A8%D9%8A%D8%A7.%20%D8%B9%D8%AF%D8%AF%20%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5%20%D9%88%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B3%D8%A8%3A">تواصل عبر واتساب</a>
+    </section>
+
+  </main>
+
+  <!-- الفوتر: استبدله بالفوتر الموحّد للفريق عند الدمج -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>سديد للسفر والسياحة</p>
+      <p>هاتف وواتساب: <a href="tel:+218935774505" dir="ltr">+218 935 774 505</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

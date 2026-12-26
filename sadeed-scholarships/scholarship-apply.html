@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>طلب تقديم على منحة | سديد</title>
+  <meta name="description" content="نموذج طلب التقديم على منحة دراسية وحجز موعد">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="css/listings.css">
+</head>
+<body>
+
+  <!-- الهيدر: استبدله بالهيدر الموحّد للفريق عند الدمج -->
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="index.html">سديد</a>
+      <input type="checkbox" id="menu" class="menu-toggle">
+      <label for="menu" class="menu-btn">القائمة</label>
+      <nav aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="scholarships.html" class="active">المنح الدراسية</a>
+        <a href="tours.html">الرحلات السياحية</a>
+        <a href="login.html">تسجيل الدخول</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <div class="container">
+        <a class="back" href="scholarships.html">كل المنح</a>
+        <h1>طلب تقديم على منحة</h1>
+        <p>اكتب بياناتك واختر موعدًا مناسبًا. لا نطلب منك رفع أي مستندات هنا، فمراجعتها تتم في الموعد.</p>
+      </div>
+    </section>
+
+    <!--
+      ملاحظة للفريق:
+      1) هذه الصفحة يجب ألا تُفتح إلا بعد تسجيل الدخول. المنع الفعلي يحتاج كود من جهة السيرفر.
+      2) الحقول بدون name عمدًا حتى لا تظهر بيانات الطالب في رابط الصفحة.
+         عند الربط بقاعدة البيانات: أضف name لكل حقل، وغيّر النموذج إلى method="post".
+    -->
+    <div class="container form-wrap">
+      <p class="notice">يلزم تسجيل الدخول قبل تعبئة النموذج. <a href="login.html">تسجيل الدخول</a></p>
+
+      <form action="scholarship-booked.html" class="form">
+        <div class="chosen-box">
+          <p class="chosen" id="minsk">المنحة المختارة: <strong>منحة البكالوريوس في الهندسة، مينسك</strong> <a href="scholarships.html">تغيير</a></p>
+          <p class="chosen" id="moscow">المنحة المختارة: <strong>منحة الماجستير في علوم الحاسوب، موسكو</strong> <a href="scholarships.html">تغيير</a></p>
+          <p class="chosen" id="belgrade">المنحة المختارة: <strong>منحة الدكتوراه في إدارة الأعمال، بلغراد</strong> <a href="scholarships.html">تغيير</a></p>
+          <div class="chosen-fallback field">
+            <label for="scholarship">المنحة المطلوبة</label>
+            <select id="scholarship">
+              <option>منحة البكالوريوس في الهندسة، مينسك</option>
+              <option>منحة الماجستير في علوم الحاسوب، موسكو</option>
+              <option>منحة الدكتوراه في إدارة الأعمال، بلغراد</option>
+            </select>
+          </div>
+        </div>
+
+        <fieldset>
+          <legend>بياناتك الشخصية</legend>
+          <div class="field"><label for="fullname">الاسم الكامل كما في الجواز</label><input id="fullname" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="phone">رقم الهاتف (واتساب)</label><input id="phone" type="tel" dir="ltr" autocomplete="tel" placeholder="09XXXXXXXX" pattern="[0-9+ ]{9,16}" title="اكتب رقم الهاتف بالأرقام فقط" required></div>
+          <div class="field"><label for="email">البريد الإلكتروني</label><input id="email" type="email" dir="ltr" autocomplete="email" required></div>
+          <div class="field"><label for="city">مدينة الإقامة</label><input id="city" type="text" autocomplete="address-level2" required></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>مؤهلك الدراسي</legend>
+          <div class="field"><label for="degree">آخر مؤهل حصلت عليه</label>
+            <select id="degree" required><option value="">اختر</option><option>ثانوية عامة</option><option>دبلوم</option><option>بكالوريوس</option><option>ماجستير</option></select></div>
+          <div class="field"><label for="grade">المعدل أو التقدير</label><input id="grade" type="text" required></div>
+          <div class="field"><label for="major">التخصص المطلوب</label><input id="major" type="text" required></div>
+          <div class="field"><label for="langlevel">مستواك في لغة الدراسة</label>
+            <select id="langlevel" required><option value="">اختر</option><option>لا أتحدثها بعد</option><option>مبتدئ</option><option>متوسط</option><option>متقدم</option><option>لدي شهادة لغة</option></select></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>موعد استكمال الإجراءات</legend>
+          <div class="field wide choices">
+            <label><input type="radio" name="method" value="office" checked> حضور إلى المكتب</label>
+            <label><input type="radio" name="method" value="whatsapp"> عبر خدمة العملاء على واتساب</label>
+          </div>
+          <div class="field"><label for="date">اليوم المفضل</label><input id="date" type="date" min="2026-12-27" required></div>
+          <div class="field"><label for="period">الفترة المفضلة</label>
+            <select id="period" required><option value="">اختر</option><option>صباحًا</option><option>بعد الظهر</option></select></div>
+          <div class="field wide"><label for="notes">ملاحظات (اختياري)</label><textarea id="notes" rows="3"></textarea></div>
+        </fieldset>
+
+        <label class="agree"><input type="checkbox" required> أوافق على أن يتواصل معي فريق سديد بخصوص هذا الطلب، وأفهم أن قرار القبول يعود للجامعة.</label>
+        <button class="btn" type="submit">إرسال الطلب وحجز الموعد</button>
+      </form>
+    </div>
+
+  </main>
+
+  <!-- الفوتر: استبدله بالفوتر الموحّد للفريق عند الدمج -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>سديد للسفر والسياحة</p>
+      <p>هاتف وواتساب: <a href="tel:+218935774505" dir="ltr">+218 935 774 505</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

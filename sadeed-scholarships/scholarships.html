@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المنح الدراسية | سديد</title>
+  <meta name="description" content="منح وفرص دراسية في الخارج مع إرشاد سديد في التقديم">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="css/listings.css">
+</head>
+<body>
+
+  <!-- الهيدر: استبدله بالهيدر الموحّد للفريق عند الدمج -->
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="index.html">سديد</a>
+      <input type="checkbox" id="menu" class="menu-toggle">
+      <label for="menu" class="menu-btn">القائمة</label>
+      <nav aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="scholarships.html" class="active">المنح الدراسية</a>
+        <a href="tours.html">الرحلات السياحية</a>
+        <a href="login.html">تسجيل الدخول</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <div class="container">
+        <h1>المنح الدراسية</h1>
+        <p>اختر المنحة التي تناسبك واطّلع على شروطها، وفريق سديد يساعدك في تجهيز الأوراق والتقديم.</p>
+      </div>
+    </section>
+
+    <section class="container list-section">
+
+      <!-- الفلتر يعمل بـ CSS فقط: قيمة value تطابق data-type في كل مستطيل -->
+      <div class="filterable">
+        <fieldset class="filter">
+          <legend>المستوى الدراسي</legend>
+          <label><input type="radio" name="filter" value="all" checked><span>الكل</span></label>
+          <label><input type="radio" name="filter" value="a"><span>بكالوريوس</span></label>
+          <label><input type="radio" name="filter" value="b"><span>ماجستير</span></label>
+          <label><input type="radio" name="filter" value="c"><span>دكتوراه</span></label>
+        </fieldset>
+      <div class="cards">
+        <!-- منحة: مينسك -->
+        <article class="card" data-type="a">
+          <img src="images/minsk.jpg" alt="مدينة مينسك">
+          <div class="card-body">
+            <p class="card-top"><span>مينسك، بيلاروسيا</span> <span class="status open">التقديم مفتوح</span></p>
+            <h2><a href="scholarship-minsk.html">منحة البكالوريوس في الهندسة</a></h2>
+            <p>دراسة الهندسة في جامعة حكومية بمينسك، مع تخفيض على الرسوم الدراسية وسكن جامعي قريب من الكلية.</p>
+            <dl class="facts">
+              <div><dt>المستوى</dt><dd>بكالوريوس</dd></div>
+              <div><dt>التغطية</dt><dd>جزئية</dd></div>
+              <div><dt>آخر موعد</dt><dd>30 أبريل 2027</dd></div>
+            </dl>
+            <span class="more" aria-hidden="true">عرض التفاصيل</span>
+          </div>
+        </article>
+
+        <!-- منحة: موسكو -->
+        <article class="card" data-type="b">
+          <img src="images/moscow.jpg" alt="مدينة موسكو">
+          <div class="card-body">
+            <p class="card-top"><span>موسكو، روسيا</span> <span class="status open">التقديم مفتوح</span></p>
+            <h2><a href="scholarship-moscow.html">منحة الماجستير في علوم الحاسوب</a></h2>
+            <p>برنامج ماجستير يُدرَّس بالإنجليزية، يغطي الرسوم الدراسية والسكن مع مكافأة شهرية للطالب.</p>
+            <dl class="facts">
+              <div><dt>المستوى</dt><dd>ماجستير</dd></div>
+              <div><dt>التغطية</dt><dd>كاملة</dd></div>
+              <div><dt>آخر موعد</dt><dd>15 مارس 2027</dd></div>
+            </dl>
+            <span class="more" aria-hidden="true">عرض التفاصيل</span>
+          </div>
+        </article>
+
+        <!-- منحة: قازان -->
+        <article class="card" data-type="a">
+          <img src="images/kazan.jpg" alt="مدينة قازان">
+          <div class="card-body">
+            <p class="card-top"><span>قازان، روسيا</span> <span class="status closed">التقديم مغلق</span></p>
+            <h2><a href="scholarship-kazan.html">منحة البكالوريوس في العلوم الطبية</a></h2>
+            <p>دراسة العلوم الطبية في قازان مع سنة تحضيرية للغة. التقديم مغلق حاليًا، ويمكنك السؤال عن الدورة القادمة.</p>
+            <dl class="facts">
+              <div><dt>المستوى</dt><dd>بكالوريوس</dd></div>
+              <div><dt>التغطية</dt><dd>جزئية</dd></div>
+              <div><dt>آخر موعد</dt><dd>1 ديسمبر 2026</dd></div>
+            </dl>
+            <span class="more" aria-hidden="true">عرض التفاصيل</span>
+          </div>
+        </article>
+
+        <!-- منحة: بلغراد -->
+        <article class="card" data-type="c">
+          <img src="images/belgrade.jpg" alt="مدينة بلغراد">
+          <div class="card-body">
+            <p class="card-top"><span>بلغراد، صربيا</span> <span class="status open">التقديم مفتوح</span></p>
+            <h2><a href="scholarship-belgrade.html">منحة الدكتوراه في إدارة الأعمال</a></h2>
+            <p>برنامج دكتوراه بالإنجليزية في بلغراد، يغطي الرسوم والتأمين الصحي ويوفر مشرفًا لبحثك.</p>
+            <dl class="facts">
+              <div><dt>المستوى</dt><dd>دكتوراه</dd></div>
+              <div><dt>التغطية</dt><dd>الرسوم كاملة</dd></div>
+              <div><dt>آخر موعد</dt><dd>31 مايو 2027</dd></div>
+            </dl>
+            <span class="more" aria-hidden="true">عرض التفاصيل</span>
+          </div>
+        </article>
+
+      </div>
+      </div>
+    </section>
+
+    <section class="steps-section">
+      <div class="container">
+        <h2>كيف تتقدّم مع سديد؟</h2>
+        <ol class="steps">
+          <li><h3>اختر المنحة</h3><p>قارن بين المنح وتأكد من الشروط واللغة المطلوبة.</p></li>
+          <li><h3>املأ النموذج</h3><p>سجّل دخولك واكتب بياناتك الأساسية في دقائق.</p></li>
+          <li><h3>احجز موعدك</h3><p>اختر اليوم المناسب، والفريق يؤكده معك.</p></li>
+          <li><h3>أكمل الإجراءات</h3><p>بالحضور إلى المكتب أو مع خدمة العملاء على واتساب.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="container help">
+      <div>
+        <h2>لم تجد منحة تناسبك؟</h2>
+        <p>أرسل لنا تخصصك ومستواك الدراسي، ونبحث معك عن الفرص المتاحة.</p>
+      </div>
+      <a class="btn" href="https://wa.me/218935774505?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9%20%D9%81%D9%8A%20%D8%A5%D9%8A%D8%AC%D8%A7%D8%AF%20%D9%85%D9%86%D8%AD%D8%A9%20%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9%20%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9.">تواصل عبر واتساب</a>
+    </section>
+
+  </main>
+
+  <!-- الفوتر: استبدله بالفوتر الموحّد للفريق عند الدمج -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>سديد للسفر والسياحة</p>
+      <p>هاتف وواتساب: <a href="tel:+218935774505" dir="ltr">+218 935 774 505</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
