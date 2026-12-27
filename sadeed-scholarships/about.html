@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>حولنا | سديد للسفر والسياحة</title>
+    <meta name="description"
+        content="تعريف بمنصة سديد والخدمات المعروضة حالياً في الموقع للمنح الدراسية، الرحلات السياحية، التأشيرات، والاستشارات الطلابية.">
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="css/listings.css">
+    <style>
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--navy);
+        }
+
+        .about-wrap {
+            padding-block: 40px 72px;
+            display: grid;
+            gap: 28px;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .about-box {
+            background: var(--white);
+            border: 1px solid var(--stone);
+            border-radius: 14px;
+            padding: 24px;
+        }
+
+        .about-box h2 {
+            margin-bottom: 10px;
+            color: var(--navy);
+        }
+
+        .about-box ul {
+            padding-inline-start: 22px;
+            display: grid;
+            gap: 8px;
+        }
+
+        .about-box li::marker {
+            color: var(--sapphire);
+        }
+
+        @media (max-width: 860px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-row">
+            <a class="logo" href="index.html">سديد</a>
+            <input type="checkbox" id="menu" class="menu-toggle">
+            <label for="menu" class="menu-btn">القائمة</label>
+            <nav aria-label="القائمة الرئيسية">
+                <a href="index.html">الرئيسية</a>
+                <a href="about.html" class="active">حولنا</a>
+                <a href="scholarships.html">المنح الدراسية</a>
+                <a href="tours.html">الرحلات السياحية</a>
+                <a href="login.html">تسجيل الدخول</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <div class="container">
+                <h1>حول منصة سديد</h1>
+                <p>واجهة تعريفية تعرض الخدمات التي تم تضمينها في النسخة الحالية من الموقع، مع توضيح آلية التواصل
+                    والخطوات المتاحة لكل خدمة.</p>
+            </div>
+        </section>
+
+        <section class="container about-wrap">
+            <p class="notice">
+                توضيح: هذه الصفحة تعكس نطاق الخدمات المفعّلة والمعروضة في الموقع حالياً فقط؛ بعض خصائص الحجز الإلكتروني
+                ما تزال قيد التطوير المستقبلي وتتم المتابعة الفعلية عبر الهاتف أو واتساب.
+            </p>
+
+            <div class="about-grid">
+                <article class="about-box">
+                    <h2>الخدمات المعروضة في الموقع</h2>
+                    <ul>
+                        <li><strong>المنح الدراسية:</strong> استعراض الفرص الجامعية وشروط التقديم (مثل بيلاروسيا، روسيا،
+                            صربيا وغيرها حسب التوفر).</li>
+                        <li><strong>الرحلات السياحية:</strong> عرض برامج ومنح/باقات سياحية لليبيا وتونس ووجهات أخرى، مع
+                            عروض مخصصة للمواطنين الليبيين عبر التواصل المباشر.</li>
+                        <li><strong>حجز مواعيد التأشيرة:</strong> إرشاد حول قائمة المستندات وترتيب المواعيد حسب توفر
+                            السفارات أو المراكز في ليبيا.</li>
+                        <li><strong>الطيران والفنادق:</strong> الاستفسار وتأكيد الحجز مباشرة مع الفريق (غير متاح للحجز
+                            الأونلاين عبر الموقع).</li>
+                        <li><strong>الاستشارات والقبول الجامعي:</strong> مساعدة الطلاب في اختيار التخصص والمرحلة
+                            (بكالوريوس، ماجستير، دكتوراه) ومتابعة الملف.</li>
+                    </ul>
+                </article>
+
+                <article class="about-box">
+                    <h2>تنبيهات مهمة وحدود النسخة الحالية</h2>
+                    <ul>
+                        <li><strong>الأسعار:</strong> غير ثابتة وتختلف حسب العرض، الوجهة، التواريخ، والخدمات المشمولة.
+                        </li>
+                        <li><strong>الحجز السياحي الإلكتروني:</strong> تصفح العروض متاح، بينما الحجز المباشر للزوار
+                            الدوليين عبر الموقع ضمن المراحل القادمة.</li>
+                        <li><strong>القرارات النهائية:</strong> قرار القبول الجامعي يعود للجامعات، وقرار منح التأشيرة
+                            يعود للسفارة أو الجهة المختصة.</li>
+                        <li><strong>التواصل المباشر:</strong> لمتابعة الطلبات أو الاستفسار عن العروض الحالية عبر الهاتف
+                            أو واتساب على الرقم <a href="tel:+218935774505" dir="ltr">+218 935 774 505</a>.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+        <section class="container help">
+            <div>
+                <h2>جاهز للبدء أو الاستفسار؟</h2>
+                <p>يمكنك تصفح المنح والرحلات مباشرة أو التواصل مع الفريق لتأكيد التفاصيل.</p>
+            </div>
+            <a class="btn" href="https://wa.me/218935774505" target="_blank" rel="noopener">تواصل عبر واتساب</a>
+        </section>
+        
+        </main>
+        
+        <footer class="site-footer">
+            <div class="container footer-row">
+                <p>سديد للسفر والسياحة</p>
+                <p>هاتف وواتساب: <a href="tel:+218935774505" dir="ltr">+218 935 774 505</a></p>
+            </div>
+        </footer>
+        
+        </body>
+        
+        </html>

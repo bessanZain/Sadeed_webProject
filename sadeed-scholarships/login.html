@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>تسجيل الدخول | سديد</title>
+    <meta name="description" content="تسجيل الدخول إلى منصة سديد لمتابعة طلبات المنح وحجز المواعيد">
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="css/listings.css">
+    <style>
+        /* تثبيت شريط التنقل في الأعلى */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--navy);
+        }
+
+        /* جعل الفوتر في الأسفل دائماً */
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex: 1;
+            display: grid;
+            place-items: center;
+            padding: 2rem 1rem;
+        }
+
+        /* بطاقة تسجيل الدخول بحجم صغير ومرتب */
+        .login-box {
+            width: 100%;
+            max-width: 360px;
+            background: var(--white);
+            border: 1px solid var(--stone);
+            border-radius: 14px;
+            padding: 1.75rem;
+            box-shadow: 0 8px 24px rgb(17 34 80 / .08);
+        }
+
+        .login-box h1 {
+            font-size: 1.4rem;
+            color: var(--navy);
+            margin-bottom: 0.25rem;
+            text-align: center;
+        }
+
+        .login-box p {
+            font-size: 0.9rem;
+            color: var(--sapphire);
+            margin-bottom: 1.25rem;
+            text-align: center;
+        }
+
+        .login-box .form {
+            gap: 14px;
+        }
+
+        .login-box .field input:not([type="checkbox"]) {
+            min-height: 42px;
+            padding: 6px 10px;
+            font-size: 0.95rem;
+        }
+
+        .login-box .agree {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+
+        .login-box .agree input {
+            width: 18px;
+            height: 18px;
+            margin: 0;
+        }
+
+        .login-box .btn {
+            width: 100%;
+            padding: 10px;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container header-row">
+            <a class="logo" href="index.html">سديد</a>
+            <input type="checkbox" id="menu" class="menu-toggle">
+            <label for="menu" class="menu-btn">القائمة</label>
+            <nav aria-label="القائمة الرئيسية">
+                <a href="index.html">الرئيسية</a>
+                <a href="about.html">حولنا</a>
+                <a href="scholarships.html">المنح الدراسية</a>
+                <a href="tours.html">الرحلات السياحية</a>
+                <a href="login.html" class="active">تسجيل الدخول</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="login-box">
+            <h1>تسجيل الدخول</h1>
+            <p>أدخل بياناتك لمتابعة طلباتك ومواعيدك</p>
+
+            <form action="scholarship-apply.html" method="post" class="form">
+                <div class="field wide">
+                    <label for="identifier">البريد الإلكتروني أو رقم الهاتف</label>
+                    <input id="identifier" name="identifier" type="text" autocomplete="username" required>
+                </div>
+
+                <div class="field wide">
+                    <label for="password">كلمة المرور</label>
+                    <input id="password" name="password" type="password" autocomplete="current-password" required>
+                </div>
+
+                <label class="agree wide">
+                    <input type="checkbox" name="remember">
+                    <span>تذكرني على هذا الجهاز</span>
+                </label>
+
+                <button class="btn wide" type="submit">دخول</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-row">
+            <p>سديد للسفر والسياحة</p>
+            <p>هاتف وواتساب: <a href="tel:+218935774505" dir="ltr">+218 935 774 505</a></p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
